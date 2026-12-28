@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
  document.querySelectorAll('[data-en]').forEach(el=>el.dataset.nl=el.textContent);
  const models=[{id:'long',nl:'Lange khimaar',en:'Long khimaar',price:39.95,scale:.90},{id:'extra-long',nl:'Volledige bedekking (tot de voeten)',en:'Full coverage (to the feet)',price:44.95,scale:1.03}];
  const fabrics=[{id:'polyester',name:'Polyester',nl:'Momenteel de beschikbare stof.',en:'Currently the available fabric.'}];
- const colors=[['black','Zwart','Black','#141414'],['mocha','Mokka','Mocha','#6B4F3A'],['olive','Olijfgroen','Olive','#4A5333'],['taupe','Taupe','Taupe','#8A7A6B'],['navy','Donkerblauw','Navy','#1C2A44'],['chocolate','Chocoladebruin','Chocolate','#3B2418']];
+ const colors=[['black','Zwart','Black','#141414'],['navy','Donkerblauw','Dark blue','#1C2A44'],['chocolate','Donkerbruin','Dark brown','#3B2418'],['dark-green','Donkergroen','Dark green','#233B2B'],['grey','Grijs','Grey','#777777'],['dark-purple','Donkerpaars','Dark purple','#38253F']];
  const money=n=>new Intl.NumberFormat(lang==='en'?'en-IE':'nl-BE',{style:'currency',currency:'EUR'}).format(n);
  const el=id=>document.getElementById(id);
  const sizeFor=v=>{let n=Number(v);return !Number.isInteger(n)||n<120||n>220?'':n<150?'XS':n<160?'S':n<167?'M':n<174?'L':n<181?'XL':'XXL'};
